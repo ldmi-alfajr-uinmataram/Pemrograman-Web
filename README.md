@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🌐 Pembuatan Website Organisasi UKM LDMI Al-Fajr UIN Mataram
-**Proyek Akhir Mata Kuliah Pemrograman Web — Kelas A7**  
+**Proyek Akhir Mata Kuliah Pemrograman Web — Kelompok A7**  
 Program Studi Teknologi Informasi, Fakultas Dakwah dan Ilmu Komunikasi  
 **Universitas Islam Negeri (UIN) Mataram**
 
@@ -21,7 +21,7 @@ Website ini berfungsi sebagai pusat informasi organisasi, direktori 35 pengurus 
 
 ---
 
-## 👥 Identitas Anggota Kelompok (Kelas A7)
+## 👥 Identitas Anggota Kelompok (Kelompok A7)
 
 | No | Nama Lengkap | NIM | Kelas | Fokus Tanggung Jawab Utama |
 | :-: | :--- | :---: | :---: | :--- |
