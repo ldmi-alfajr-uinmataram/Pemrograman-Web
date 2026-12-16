@@ -2,7 +2,7 @@
 
 # 🌐 Pembuatan Website Organisasi UKM LDMI Al-Fajr UIN Mataram
 **Proyek Akhir Mata Kuliah Pemrograman Web — Kelompok A7**  
-Program Studi Teknologi Informasi, Fakultas Dakwah dan Ilmu Komunikasi  
+Program Studi Teknologi Informasi, Fakultas Sains dan Teknologi  
 **Universitas Islam Negeri (UIN) Mataram**
 
 ![HTML5](https://img.shields.io/badge/HTML5-Semantik-E34F26?style=for-the-badge&logo=html5&logoColor=white)
