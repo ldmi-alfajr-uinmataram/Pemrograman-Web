@@ -1,4 +1,4 @@
-// Seleksi Elemen DOM
+// Formulir Pendaftaran LDMI Al-Fajr - Alka Sanaya
 const formPendaftaran = document.getElementById("formPendaftaran");
 const pesanError = document.getElementById("pesanError");
 const inputNama = document.getElementById("namaLengkap");
