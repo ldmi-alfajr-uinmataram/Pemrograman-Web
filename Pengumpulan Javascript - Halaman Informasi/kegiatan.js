@@ -1,3 +1,4 @@
+// Katalog Kegiatan LDMI Al-Fajr - Nayla Ghassani
 const dataKegiatan = [
     { nama: "Public Speaking Class", deskripsi: "Pelatihan komunikasi dan teknik berorasi di depan umum.", kategori: "Pelatihan" },
     { nama: "MABIT", deskripsi: "Malam Bina Iman dan Taqwa untuk mempererat ukhuwah kader.", kategori: "Spiritual" },
